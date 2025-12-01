@@ -11,6 +11,14 @@ Flask를 사용한 웹 기반 숫자야구 게임입니다. 챗봇과 함께 즐
 - 볼(B): 숫자는 맞지만 위치가 다른 경우
 - 아웃: 숫자가 전혀 맞지 않는 경우
 
+## 실행 이미지
+<img width="1689" height="870" alt="스크린샷 2025-12-01 오후 6 24 31" src="https://github.com/user-attachments/assets/d1b4269f-eced-46cf-b111-7cb9773c39f9" />
+<img width="1689" height="870" alt="스크린샷 2025-12-01 오후 6 24 39" src="https://github.com/user-attachments/assets/63d1985c-ee5b-4e1a-8b0f-dd1747592419" />
+<img width="1689" height="883" alt="스크린샷 2025-12-01 오후 6 24 56" src="https://github.com/user-attachments/assets/9cbf3831-44f1-423c-946a-b51411630e29" />
+<img width="1689" height="883" alt="스크린샷 2025-12-01 오후 6 25 15" src="https://github.com/user-attachments/assets/89e0a1d2-3b09-4243-9adb-0fe47812b2bb" />
+
+
+
 ## 실행 방법
 
 ### 1. 가상환경 설정 (선택사항)
